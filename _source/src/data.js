@@ -135,8 +135,8 @@ export const STORIES = [
     id: 's1', rating: 5, featured: true,
     name: { en: 'Nour H.', ar: 'نور ح.' },
     meta: { en: 'Dinner for two · November', ar: 'عشاء لفردين · نوفمبر' },
-    en: 'We came for the octopus and stayed three hours. Nobody rushed us, the bread kept coming, and the fish was the best I have had. The room gets quieter as the night goes on, which is exactly what we wanted.',
-    ar: 'جينا عشان الأوكتوبس وقعدنا تلات ساعات. محدش استعجلنا، والعيش فضل يجي، والسمك أحسن حاجة دوقتها. الصالة بتهدى كل ما الليل يتقدّم، وده بالظبط اللي كنا عايزينه.',
+    en: 'We came for the octopus and stayed three hours. Nobody rushed us, the bread kept coming, and the fish was the best I have had in years. The room gets quieter as the night goes on, which is exactly what we wanted.',
+    ar: 'جينا عشان الأوكتوبس وقعدنا تلات ساعات. محدش استعجلنا، والعيش فضل يجي، والسمك أحسن حاجة دوقتها من سنين. الصالة بتهدى كل ما الليل يتقدّم، وده بالظبط اللي كنا عايزينه.',
   },
   {
     id: 's2', rating: 5,
