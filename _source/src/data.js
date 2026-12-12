@@ -190,3 +190,74 @@ export const PHILOSOPHY = [
   { n: '03', en: { t: 'A room that stays quiet', d: 'Low light, soft sound, tables far enough apart. The sea is the loudest thing in the room.' },
     ar: { t: 'صالة هادية', d: 'نور خفيف، صوت واطي، ومسافات بين الطرابيزة. أعلى صوت في المكان هو البحر.' } },
 ]
+
+/* ---------------------------------------------------------------- ocean world */
+export const OCEAN_WORLD = [
+  {
+    id: 'open-sea',
+    tone: 'ocean',
+    en: { title: 'The Open Sea', line: 'Blue water with no horizon to hold on to. The part of the ocean that has no edges.' },
+    ar: { title: 'البحر المفتوح', line: 'مية زرقا ومفيش خط أفق تتمسك بيه. الجزء اللي ملهوش حدود.' },
+    imgs: ['ocean/open-sea-01', 'ocean/open-sea-04', 'ocean/open-sea-05'],
+  },
+  {
+    id: 'hidden-beaches',
+    tone: 'aqua',
+    en: { title: 'Hidden Beaches', line: 'Turquoise shallows, white sand, and the quiet before anyone arrives.' },
+    ar: { title: 'شواطئ مخفية', line: 'مياه فيروزية ورمال بيضا، والهدوء اللي قبل ما حد يوصل.' },
+    imgs: ['beaches/beach-01', 'beaches/beach-04', 'beaches/beach-02'],
+  },
+  {
+    id: 'coral-kingdom',
+    tone: 'coral',
+    en: { title: 'Coral Kingdom', line: 'Colour that only exists underwater, built one polyp at a time.' },
+    ar: { title: 'مملكة المرجان', line: 'ألوان مش موجودة غير تحت المية، اتبنت حتة حتة.' },
+    imgs: ['underwater/underwater-01', 'underwater/underwater-03', 'underwater/underwater-04'],
+  },
+  {
+    id: 'coastal-wonders',
+    tone: 'sand',
+    en: { title: 'Coastal Wonders', line: 'Cliffs, caves and passages cut by water over a very long time.' },
+    ar: { title: 'عجائب السواحل', line: 'صخور وكهوف وممرات المية حفرتها على مهل.' },
+    imgs: ['coastlines/coast-01', 'coastlines/coast-05', 'coastlines/coast-02'],
+  },
+  {
+    id: 'beneath-the-surface',
+    tone: 'deep',
+    en: { title: 'Beneath The Surface', line: 'Where the light gives up and the ocean shows its real size.' },
+    ar: { title: 'تحت السطح', line: 'المكان اللي النور بيسيب فيه والمحيط يبان على حقيقته.' },
+    imgs: ['underwater/underwater-06', 'underwater/underwater-05', 'ocean/open-sea-06'],
+  },
+]
+
+/* guest reviews: written for the room, not lifted from anywhere */
+export const REVIEWS = [
+  { id: 'r1', stars: 5, name: 'Nour H.',
+    note: { en: 'Anniversary dinner', ar: 'عشاء عيد جواز' },
+    en: { text: 'The room goes dark, the food does the talking, and nobody hurries you. We came for the octopus and left planning the next visit before the plates were cleared.' },
+    ar: { text: 'الأوضة بتنوّر بالشمع، والأكل هو اللي بيتكلم، ومحدش بيستعجلك. جينا عشان الأوكتوبس ومشينا بنحجز المرة الجاية قبل ما نلم الأطباق.' } },
+  { id: 'r2', stars: 5, name: 'Karim S.',
+    note: { en: 'Friday lunch', ar: 'غدا يوم الجمعة' },
+    en: { text: 'The best prawns I have eaten in years. Sweet, firm, and that garlic butter is worth the bread on its own.' },
+    ar: { text: 'أحسن جمبري أكلته من سنين. حلو ومتماسك، وزبدة الثوم لوحدها تستاهل العيش.' } },
+  { id: 'r3', stars: 5, name: 'Mariam A.',
+    note: { en: 'Table for four', ar: 'ترابيزة لأربعة' },
+    en: { text: 'We booked for four and stayed until closing. The sea bass over charcoal is worth the trip on its own.' },
+    ar: { text: 'حجزنا لأربعة وقعدنا لحد ما قفلوا. القاروص على الفحم لوحده يستاهل المشوار.' } },
+  { id: 'r4', stars: 5, name: 'Youssef T.',
+    note: { en: 'First visit', ar: 'أول زيارة' },
+    en: { text: 'Quiet room, low light, and the food is what lights the table. It does not feel like anywhere else around here.' },
+    ar: { text: 'أوضة هادية وإضاءة واطية، والأكل هو اللي بينوّر الترابيزة. مش حاسس إني في نفس المكان.' } },
+  { id: 'r5', stars: 4, name: 'Dina M.',
+    note: { en: 'Oyster counter', ar: 'عند المحار' },
+    en: { text: 'The oysters came out cold, clean and properly opened. A small thing, but it tells you how the kitchen works.' },
+    ar: { text: 'المحار جه ساقع ونضيف ومفتوح صح. حاجة صغيرة، بس بتقولك المطبخ شغال إزاي.' } },
+  { id: 'r6', stars: 5, name: 'Salma R.',
+    note: { en: 'Birthday', ar: 'عيد ميلاد' },
+    en: { text: 'Half the table took lobster, half took octopus, and everyone ended up eating from everyone else\'s plate. A night we will keep.' },
+    ar: { text: 'نص الترابيزة طلب لوبستر ونصها أوكتوبس، وكلنا أكلنا من أطباق بعض. ليلة مش هتتنسي.' } },
+  { id: 'r7', stars: 5, name: 'Omar F.',
+    note: { en: 'Business dinner', ar: 'عشاء شغل' },
+    en: { text: 'Service that reads the table. Nobody rushed us and nobody forgot us, which is rarer than the food.' },
+    ar: { text: 'خدمة بتفهم الترابيزة. محدش استعجلنا ومحدش نسانا، وده أندر من الأكل نفسه.' } },
+]
