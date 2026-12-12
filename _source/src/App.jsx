@@ -199,7 +199,7 @@ function Hero({ onGo }) {
       <div className="hero__scrim" style={{ opacity: 0.62 }} />
 
       <div className="hero__meta">
-        <span>{lang === 'ar' ? 'مأكولات بحرية · القاهرة' : 'Seafood · Cairo'}</span>
+        <span>{lang === 'ar' ? 'مأكولات بحرية' : 'Seafood'}</span>
         <span>{pick(SITE.hours, lang)}</span>
       </div>
 
